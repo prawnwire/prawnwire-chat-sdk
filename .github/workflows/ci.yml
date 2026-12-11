@@ -15,29 +15,14 @@ jobs:
       fail-fast: false
       matrix:
         node: [20, 22]
-    defaults:
-      run:
-        working-directory: prawnwire-chat-sdk
     steps:
-      # The dev dependency is a packed copy of the Node library from beside this checkout.
       - uses: actions/checkout@v4
-        with:
-          path: prawnwire-chat-sdk
-      - uses: actions/checkout@v4
-        with:
-          repository: prawnwire/prawnwire-node
-          path: prawnwire-node
       - uses: pnpm/action-setup@v4
-        with:
-          package_json_file: prawnwire-chat-sdk/package.json
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
-      - name: Pack the Node library
-        working-directory: prawnwire-node
-        run: pnpm install --frozen-lockfile && pnpm run build && npm pack
-      # Switch to --frozen-lockfile once pnpm-lock.yaml is committed (see "For maintainers" in the README).
-      - run: pnpm install --no-frozen-lockfile
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
       - run: pnpm run typecheck
       - run: pnpm test
       - run: pnpm run build

@@ -130,10 +130,8 @@ initializes it (on the first webhook, or `chat.initialize()`). Use `parseMessage
 
 ## For maintainers
 
-- This package needs `prawnwire` 0.3.0 or newer (webhook signatures, the mailbox calls). **Publish the Node SDK 0.3.0 to npm
-  first.** Until then the dev dependency is a local tarball (`file:../prawnwire-node/prawnwire-0.3.0.tgz`, made with
-  `npm pack` in the SDK) and there is no lockfile. After 0.3.0 is on npm: change the dev dependency to `^0.3.0`, run
-  `pnpm install`, commit `pnpm-lock.yaml`, and switch the workflows to `--frozen-lockfile`.
+- This package needs `prawnwire` 0.3.0 or newer (webhook signatures, the mailbox calls). It comes from npm as a dev
+  dependency, and `pnpm-lock.yaml` is committed, so the workflows install with `--frozen-lockfile`.
 - `pnpm run typecheck`, `pnpm test` (at most 3 workers; the tests run the adapter inside a real `Chat` instance against a local
   HTTP server) and `pnpm run build` are the checks. Releases are published from a `v*` tag by `.github/workflows/release.yml`.
 
