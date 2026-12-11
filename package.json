@@ -64,7 +64,7 @@
     "@chat-adapter/state-memory": "^4.47.0",
     "@types/node": "^20.19.43",
     "chat": "^4.47.0",
-    "prawnwire": "file:../prawnwire-node/prawnwire-0.3.0.tgz",
+    "prawnwire": "^0.3.0",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
     "vite": "^6.4.4",
