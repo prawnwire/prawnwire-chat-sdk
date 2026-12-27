@@ -18,8 +18,8 @@ importers:
         specifier: ^4.47.0
         version: 4.47.0
       prawnwire:
-        specifier: ^0.3.0
-        version: 0.3.0
+        specifier: ^0.4.0
+        version: 0.4.0
       tsup:
         specifier: ^8.5.1
         version: 8.5.1(postcss@8.5.35)(typescript@5.9.3)
@@ -918,8 +918,8 @@ packages:
     resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
-  prawnwire@0.3.0:
-    resolution: {integrity: sha512-hC5sxrBqaAs3FFSS/l/qp5ALbyIrmfC3YzrGFnKQ/DJ4rHgVKGpEDOotV/loXE6/v0GFGmU877ICgagxWHfpDA==}
+  prawnwire@0.4.0:
+    resolution: {integrity: sha512-S61OUj6VPqhh8Lr41bgszMvn749oPTMnTkJ91ByBz+h1wT5mAGFkFv3mcnuLne/f4nXNQj2hjgPLr9LmuJT7sw==}
     engines: {node: '>=18'}
 
   readdirp@4.1.2:
@@ -1996,7 +1996,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  prawnwire@0.3.0: {}
+  prawnwire@0.4.0: {}
 
   readdirp@4.1.2: {}
 

@@ -105,6 +105,9 @@ These reject with the Chat SDK's `NotImplementedError` (its `feature` names the 
 | `startTyping` | Email has no typing indicator. |
 | Files on a post (`files`, `attachments`) | The mailbox send takes text and HTML only. |
 
+Templates are not part of a chat either: a post is text or a card. To send a template message, use `prawnwire`'s
+`emails.sendWithTemplate` with the same API key.
+
 Also not supported: buttons and other interactive card parts (a link button is kept as a link; tables, charts and inputs are
 left out), ephemeral messages, modals, scheduled messages, and posting to a channel. Sending can still be refused by the
 mailbox: the post rejects with a `PrawnwireError` whose `code` is `receive_only`, `paused`, `daily_cap`, `thread_cap`,
