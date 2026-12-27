@@ -1,6 +1,6 @@
 {
   "name": "@prawnwire/chat-sdk",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Prawnwire adapter for Vercel's Chat SDK: an AI agent that reads and answers email in a Prawnwire agent mailbox.",
   "keywords": [
     "prawnwire",
@@ -58,13 +58,13 @@
   },
   "peerDependencies": {
     "chat": "^4.15.0",
-    "prawnwire": "^0.3.0"
+    "prawnwire": "^0.4.0"
   },
   "devDependencies": {
     "@chat-adapter/state-memory": "^4.47.0",
     "@types/node": "^20.19.43",
     "chat": "^4.47.0",
-    "prawnwire": "file:../prawnwire-node/prawnwire-0.3.0.tgz",
+    "prawnwire": "file:../prawnwire-node/prawnwire-0.4.0.tgz",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
     "vite": "^6.4.4",

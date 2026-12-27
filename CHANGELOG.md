@@ -6,6 +6,11 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-27
+
+Requires `prawnwire` 0.4.0 or newer. The adapter itself is unchanged: a mailbox answers in a thread, and the template and Newsletters calls of
+`prawnwire` 0.4.0 are not part of a chat. Use the `prawnwire` client next to the adapter for those.
+
 ## [0.1.0] - 2026-12-11
 
 ### Added
